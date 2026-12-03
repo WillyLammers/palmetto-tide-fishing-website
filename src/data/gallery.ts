@@ -18,6 +18,11 @@ export type GalleryPhoto = {
 };
 
 const rows: [number, number, number, Species?][] = [
+  [108, 1086, 1448],
+  [109, 1200, 1600, "redfish"],
+  [110, 1200, 1600],
+  [111, 1200, 1600, "redfish"],
+  [112, 1086, 1448, "redfish"],
   [91, 1200, 1600, "shark"],
   [92, 1200, 1600, "redfish"],
   [93, 1086, 1448, "redfish"],

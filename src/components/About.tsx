@@ -16,8 +16,8 @@ export default function About({
             <div className="relative max-w-md mx-auto lg:max-w-none">
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl shadow-2xl">
                 <Image
-                  src="/images/about/captain-joseph.jpg"
-                  alt="Captain Joseph Christy at the helm of Palmetto Tide Charters"
+                  src="/images/about/about-me.jpeg"
+                  alt="Captain Joseph Christy holding a redfish"
                   fill
                   className="object-cover"
                   style={{ objectPosition: "62% 30%" }}
@@ -57,6 +57,24 @@ export default function About({
               He runs a shallow-draft bay boat, which keeps the shallowest water in reach. The part he cares about most
               is watching someone land their first saltwater fish. It puts him right back to being ten years old.
             </p>
+
+            <div className="flex items-center gap-5 max-w-xl mb-10">
+              <div className="relative w-24 h-24 shrink-0 overflow-hidden rounded-full shadow-lg">
+                <Image
+                  src="/images/about/captain-joseph.jpg"
+                  alt="Captain Joseph Christy at the helm"
+                  fill
+                  className="object-cover"
+                  style={{ objectPosition: "60% 35%" }}
+                  sizes="96px"
+                />
+              </div>
+              <p className="font-body text-slate text-[15px] leading-[1.7]">
+                <span className="font-heading uppercase tracking-[0.15em] text-navy text-sm">Meet the Capt.</span>
+                <br />
+                Born and raised in Charleston. USCG licensed, with more than fifteen years on these waters.
+              </p>
+            </div>
 
             <dl className="grid grid-cols-3 gap-4 max-w-md pt-8 border-t border-sand-dark items-end">
               {[

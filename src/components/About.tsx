@@ -16,8 +16,8 @@ export default function About({
             <div className="relative max-w-md mx-auto lg:max-w-none">
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl shadow-2xl">
                 <Image
-                  src="/images/about/about-me.jpeg"
-                  alt="Captain Joseph Christy holding a redfish"
+                  src="/images/about/captain-joseph.jpg"
+                  alt="Captain Joseph Christy at the helm of Palmetto Tide Charters"
                   fill
                   className="object-cover"
                   style={{ objectPosition: "62% 30%" }}

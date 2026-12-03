@@ -2,8 +2,11 @@
 
 import { useEffect, useState } from "react";
 
-const MOBILE_SRC = "/videos/hero-sunset-mobile-v1.mp4";
-const DESKTOP_SRC = "/videos/hero-sunset-720.mp4";
+// Each visit plays one clip from its pool, picked at random, so the sunset
+// clip sits alongside the existing hero videos rather than replacing them.
+const MOBILE_SRCS = ["/videos/hero-mobile-v1.mp4", "/videos/hero-sunset-mobile-v1.mp4"];
+const DESKTOP_SRCS = ["/videos/hero-720.mp4", "/videos/hero-sunset-720.mp4"];
+const pickOne = (list: string[]) => list[Math.floor(Math.random() * list.length)];
 
 /**
  * Background video, attached only once the page has finished loading.
@@ -31,7 +34,11 @@ export default function HeroVideo() {
     if (reduce || saveData) return;
 
     const pick = () =>
-      setSrc(window.matchMedia("(max-width: 767px) and (orientation: portrait)").matches ? MOBILE_SRC : DESKTOP_SRC);
+      setSrc(
+        pickOne(
+          window.matchMedia("(max-width: 767px) and (orientation: portrait)").matches ? MOBILE_SRCS : DESKTOP_SRCS
+        )
+      );
 
     // Safari has no requestIdleCallback; a short timeout after load is close enough.
     const hasIdle = typeof window.requestIdleCallback === "function";

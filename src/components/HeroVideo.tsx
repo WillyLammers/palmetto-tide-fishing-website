@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-const MOBILE_SRC = "/videos/hero-mobile-v1.mp4";
-const DESKTOP_SRC = "/videos/hero-720.mp4";
+const MOBILE_SRC = "/videos/hero-sunset-mobile-v1.mp4";
+const DESKTOP_SRC = "/videos/hero-sunset-720.mp4";
 
 /**
  * Background video, attached only once the page has finished loading.
